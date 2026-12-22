@@ -1,8 +1,13 @@
 # Lab 05: Implementing Governance and Security Hardening
 
-**RBAC · Azure Policy · Cost Management · NIST Cybersecurity Framework**
+![RBAC](https://img.shields.io/badge/RBAC-0078D4?style=for-the-badge)
+![Azure Policy](https://img.shields.io/badge/Azure_Policy-7C3AED?style=for-the-badge)
+![Cost Management](https://img.shields.io/badge/Cost_Management-D97706?style=for-the-badge)
+![NIST Cybersecurity Framework](https://img.shields.io/badge/NIST_Cybersecurity_Framework-1E3A8A?style=for-the-badge)
 
-**Loom walkthrough:** [Watch the video](ADD-YOUR-LOOM-LINK-HERE)
+## Video Walkthrough
+
+ [![Watch the Loom Walkthrough](https://img.shields.io/badge/Loom-Watch_the_Walkthrough-625DF5?style=for-the-badge&logo=loom&logoColor=white)](ADD-YOUR-LOOM-LINK-HERE) <-- Click Here!
 
 ---
 
@@ -30,7 +35,7 @@ The Admin (Owner) account creates a test user in Microsoft Entra ID, then assign
 
 | Resource | Name | Purpose |
 |---|---|---|
-| Resource Group | `rg-lab05-gov-jassiel` (East US) | Scope for every control in this lab |
+| Resource Group | `rg-lab05-gov-jassiel` (Central US) | Scope for every control in this lab |
 | Entra ID User | `junior-dev-jassiel` (display name: Junior Developer) | Test identity with limited access |
 | Role Assignment | Reader, scoped to the resource group | View-only access, nothing else |
 | Policy Assignment | `Restrict-VM-Sizes` | Only allows Standard_B1s and Standard_B1ms VMs |
@@ -53,7 +58,7 @@ The Admin (Owner) account creates a test user in Microsoft Entra ID, then assign
 ## Steps
 
 ### Phase 1: Create the Resource Group
-- Created `rg-lab05-gov-jassiel` in East US as the scope for all governance controls.
+- Created `rg-lab05-gov-jassiel` in Central US as the scope for all governance controls.
 
 ### Phase 2: RBAC (Create a User and Restrict Access)
 - Created the user `junior-dev-jassiel` with the display name Junior Developer in Microsoft Entra ID.

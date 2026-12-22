@@ -20,7 +20,7 @@ I then tested each control to prove that it blocks what it should and allows wha
 
 ## Architecture Diagram
 
-![Lab 05 Architecture Diagram](images/architecture-diagram.png)
+![Lab 05 Architecture Diagram](architecture-diagram.png)
 
 The Admin (Owner) account creates a test user in Microsoft Entra ID, then assigns a Reader role, a VM (Virtual Machine) size policy, and a monthly budget, all scoped to one resource group. The Junior Developer can only view resources. Azure Policy blocks VM sizes that are not on the approved list, and the budget sends email alerts when spend crosses its thresholds.
 
